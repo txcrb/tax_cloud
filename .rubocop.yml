@@ -87,3 +87,11 @@ Naming/FileName:
       - Exclude
   Exclude:
     - ".github/workflows/*.yml"
+
+# Actions are pinned to full commit SHAs with a version comment.
+Layout/LineLength:
+  inherit_mode:
+    merge:
+    - AllowedPatterns
+  AllowedPatterns:
+  - "uses: "
