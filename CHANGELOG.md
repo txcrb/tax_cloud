@@ -4,6 +4,9 @@
 
 * [#66](https://github.com/txcrb/tax_cloud/pull/66): Link every released CHANGELOG entry to its pull request and author, and check the whole CHANGELOG with danger-changelog - [@dblock](https://github.com/dblock).
 * [#67](https://github.com/txcrb/tax_cloud/pull/67): Require new CHANGELOG entries to be added under the unreleased section again, and skip Danger comments when there is nothing to report - [@dblock](https://github.com/dblock).
+* [#69](https://github.com/txcrb/tax_cloud/pull/69): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#69](https://github.com/txcrb/tax_cloud/pull/69): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
+* [#69](https://github.com/txcrb/tax_cloud/pull/69): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ## 0.7.0 (2026/11/25)
